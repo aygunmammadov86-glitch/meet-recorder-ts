@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{font-family:sans-serif;width:250px;padding:14px;background:#202124;color:#e8eaed}
+button{width:100%;padding:10px;margin-top:8px;border:none;border-radius:6px;font-weight:600;cursor:pointer}
+#start{background:#d93025;color:#fff}#stop{background:#3c4043;color:#fff}
+button:disabled{opacity:.4;cursor:default}#timer{font-size:24px;font-weight:700;margin:8px 0}
+label{font-size:13px;display:flex;gap:6px;align-items:center;margin-top:8px}
+</style></head><body>
+<div id="status">Yoxlanılır...</div><div id="timer">00:00:00</div>
+<label><input type="checkbox" id="mic"> Mikrofonu da yaz</label>
+<button id="start">🔴 Qeydə başla</button>
+<button id="stop" disabled>⏹ Durdur və endir</button>
+<script src="dist/popup.js"></script></body></html>

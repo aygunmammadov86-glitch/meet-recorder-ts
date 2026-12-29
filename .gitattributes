@@ -1,4 +1,4 @@
-*.ts linguist-language=TypeScript
-*.js linguist-language=JavaScript
-dist/*.js linguist-minified=false
-dist/*.js linguist-generated=false
+* linguist-detectable=true
+*.ts linguist-language=TypeScript linguist-generated=false
+*.js linguist-language=JavaScript linguist-generated=false
+*.html linguist-detectable=false
